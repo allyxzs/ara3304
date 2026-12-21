@@ -1,0 +1,10 @@
+name: ara3304
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Sequences Study Coach — plans a friendly study routine for arithmetic sequence: sessions, exercises, review and streak goal (ARA 3304, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3304:
+    main: src/main.cr
